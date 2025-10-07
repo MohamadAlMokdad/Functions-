@@ -13,3 +13,9 @@ def find_max(numbers):
       biggest = i
   return biggest
 
+#Searching for the target in a list
+def linear_search(numbers, target):
+   for i in numbers:
+      if i == target:
+         return True
+   return False
